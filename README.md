@@ -17,7 +17,12 @@ For AR, KR, and SR readers, the Windows packages and documentation are **Update 
 
 ## Contact
 
-**Primary contact: Alan**
+**Primary contact: Oliver**
+
+- Email: [lijj@sinosecu.com.cn](mailto:lijj@sinosecu.com.cn)
+- WhatsApp: [+86 173 1063 0901](https://wa.me/8617310630901)
+
+**Secondary contact: Alan**
 
 - Phone: [+86 133 7162 1216](tel:+8613371621216)
 - WhatsApp: [+86 133 7162 1216](https://wa.me/8613371621216)
